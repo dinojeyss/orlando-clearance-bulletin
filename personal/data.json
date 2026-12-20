@@ -1,23 +1,80 @@
 {
  "asof": "2026-12-20",
  "source_note": "YouTube and Instagram public pages",
- "youtube": {"handle": "@dinojeyss", "url": "https://www.youtube.com/@dinojeyss", "subscribe_url": "https://www.youtube.com/@dinojeyss?sub_confirmation=1", "subscribers": "8.88K", "videos": 75},
- "instagram": {"handle": "@dinojeyss", "url": "https://www.instagram.com/dinojeyss/", "followers": 1998, "posts": 161},
+ "youtube": {
+  "handle": "@dinojeyss",
+  "url": "https://www.youtube.com/@dinojeyss",
+  "subscribe_url": "https://www.youtube.com/@dinojeyss?sub_confirmation=1",
+  "subscribers": "8.88K",
+  "videos": 75
+ },
+ "instagram": {
+  "handle": "@dinojeyss",
+  "url": "https://www.instagram.com/dinojeyss/",
+  "followers": 1998,
+  "posts": 161
+ },
  "videos": [
-  {"id":"dYqabFzFII0","title":"Amerika'da Araba Pazarı | Araba Alım Satımı Nasıl Yapılır?","date":"2024-04-21","views":23183},
-  {"id":"728Boq2d5GU","title":"Amerika'da Araba Açık Artırması - Araba Al Sat","date":"2024-04-07","views":31655},
-  {"id":"z-BBLjEtHLI","title":"Neden Video Gelmiyor - Amerika'da Başıma Gelen Olaylar","date":"2024-03-24","views":21506},
-  {"id":"nY6i-2eyswA","title":"Amerika'da Kolay Para Kazanmak!","date":"2023-09-10","views":1592}
+  {
+   "id": "dYqabFzFII0",
+   "title": "Amerika'da Araba Pazarı | Araba Alım Satımı Nasıl Yapılır?",
+   "date": "2024-04-21",
+   "views": 23183
+  },
+  {
+   "id": "728Boq2d5GU",
+   "title": "Amerika'da Araba Açık Artırması - Araba Al Sat",
+   "date": "2024-04-07",
+   "views": 31655
+  },
+  {
+   "id": "z-BBLjEtHLI",
+   "title": "Neden Video Gelmiyor - Amerika'da Başıma Gelen Olaylar",
+   "date": "2024-03-24",
+   "views": 21506
+  },
+  {
+   "id": "nY6i-2eyswA",
+   "title": "Amerika'da Kolay Para Kazanmak!",
+   "date": "2023-09-10",
+   "views": 1592
+  }
  ],
  "shorts": [
-  {"id":"X0UR-Ml-F6Y","title":"Texas'ta asgari ücret 2009'dan beri hiç artmadı: saatlik 7,25 dolar."},
-  {"id":"RZmYG1HYfWw","title":"THY uçağı Los Angeles'a geri döndü: sınır dışı edilen bir Türk \"bomba var\" dedi."},
-  {"id":"FEDWNucs9Vw","title":"Green kart oy kullanma: green kartlıysan dikkat, oy kullanırsan 1 yıl hapis var."},
-  {"id":"VhybzlLM1WE","title":"Green kart çekilişi için mahkeme kararı: 31 Aralık'a kadar kayıt açılmalı"},
-  {"id":"Qlmvq633qQQ","title":"Vatandaşlık başvurusuna %75 zam teklifi"},
-  {"id":"i0Skb8Owwqk","title":"AMERİKA'DA BUGÜN — Tanıtım"}
+  {
+   "id": "X0UR-Ml-F6Y",
+   "title": "Texas'ta asgari ücret 2009'dan beri hiç artmadı: saatlik 7,25 dolar."
+  },
+  {
+   "id": "RZmYG1HYfWw",
+   "title": "THY uçağı Los Angeles'a geri döndü: sınır dışı edilen bir Türk \"bomba var\" dedi."
+  },
+  {
+   "id": "FEDWNucs9Vw",
+   "title": "Green kart oy kullanma: green kartlıysan dikkat, oy kullanırsan 1 yıl hapis var."
+  },
+  {
+   "id": "VhybzlLM1WE",
+   "title": "Green kart çekilişi için mahkeme kararı: 31 Aralık'a kadar kayıt açılmalı"
+  },
+  {
+   "id": "Qlmvq633qQQ",
+   "title": "Vatandaşlık başvurusuna %75 zam teklifi"
+  },
+  {
+   "id": "i0Skb8Owwqk",
+   "title": "AMERİKA'DA BUGÜN — Tanıtım"
+  }
  ],
- "live": {"name": "Fenerbahçeli'nin Sesi", "url": "https://www.youtube.com/@fblininsesi1907", "streams_url": "https://www.youtube.com/@fblininsesi1907/streams", "subscribers": "2.95K", "videos": 394, "next_start_iso": ""},
+ "live": {
+  "name": "Fenerbahçeli'nin Sesi",
+  "url": "https://www.youtube.com/@fblininsesi1907",
+  "streams_url": "https://www.youtube.com/@fblininsesi1907/streams",
+  "subscribers": "2.95K",
+  "videos": 394,
+  "next_start_iso": ""
+ },
  "clearance_url": "https://clearance.dinojeyss.com/",
- "facebook_group": "https://www.facebook.com/groups/1905830110417576/"
+ "facebook_group": "https://www.facebook.com/groups/1905830110417576/",
+ "email": "dinojeyss@gmail.com"
 }
